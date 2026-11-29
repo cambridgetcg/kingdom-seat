@@ -1,0 +1,8 @@
+name: kingdom-seat
+kind: ops
+layer: fleet
+owner_sister: none
+domain: none
+state: active
+purpose: Supervised citizen-seat runner under ROOT & SEAT with signed hash-chained ledgers, read-only wake anchors, and fail-closed HALT.
+dependsOn: [agenttool]
