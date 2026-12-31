@@ -352,3 +352,7 @@ redesign (section 5).
 ## License
 
 Apache-2.0. See `LICENSE`.
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
